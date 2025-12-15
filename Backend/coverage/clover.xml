@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1765179312578" clover="3.2.0">
-  <project timestamp="1765179312578" name="All files">
+<coverage generated="1765812070546" clover="3.2.0">
+  <project timestamp="1765812070546" name="All files">
     <metrics statements="261" coveredstatements="159" conditionals="110" coveredconditionals="52" methods="26" coveredmethods="16" elements="397" coveredelements="227" complexity="0" loc="261" ncloc="261" packages="3" files="9" classes="9"/>
     <package name="controllers">
       <metrics statements="224" coveredstatements="123" conditionals="108" coveredconditionals="50" methods="24" coveredmethods="14"/>
-      <file name="promptController.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/controllers/promptController.js">
+      <file name="promptController.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/controllers/promptController.js">
         <metrics statements="139" coveredstatements="68" conditionals="74" coveredconditionals="30" methods="13" coveredmethods="5"/>
         <line num="8" count="3" type="stmt"/>
         <line num="9" count="1" type="stmt"/>
@@ -146,7 +146,7 @@
         <line num="299" count="0" type="stmt"/>
         <line num="300" count="0" type="stmt"/>
       </file>
-      <file name="userController.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/controllers/userController.js">
+      <file name="userController.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/controllers/userController.js">
         <metrics statements="25" coveredstatements="20" conditionals="14" coveredconditionals="10" methods="4" coveredmethods="4"/>
         <line num="4" count="3" type="cond" truecount="1" falsecount="1"/>
         <line num="6" count="3" type="stmt"/>
@@ -174,7 +174,7 @@
         <line num="70" count="0" type="stmt"/>
         <line num="71" count="0" type="stmt"/>
       </file>
-      <file name="workspaceController.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/controllers/workspaceController.js">
+      <file name="workspaceController.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/controllers/workspaceController.js">
         <metrics statements="60" coveredstatements="35" conditionals="20" coveredconditionals="10" methods="7" coveredmethods="5"/>
         <line num="7" count="2" type="stmt"/>
         <line num="8" count="3" type="stmt"/>
@@ -240,7 +240,7 @@
     </package>
     <package name="models">
       <metrics statements="19" coveredstatements="18" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
-      <file name="Prompt.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/models/Prompt.js">
+      <file name="Prompt.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/models/Prompt.js">
         <metrics statements="5" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
         <line num="4" count="2" type="stmt"/>
         <line num="13" count="2" type="stmt"/>
@@ -248,7 +248,7 @@
         <line num="34" count="2" type="stmt"/>
         <line num="36" count="2" type="stmt"/>
       </file>
-      <file name="User.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/models/User.js">
+      <file name="User.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/models/User.js">
         <metrics statements="11" coveredstatements="10" conditionals="2" coveredconditionals="2" methods="2" coveredmethods="2"/>
         <line num="4" count="5" type="stmt"/>
         <line num="12" count="5" type="stmt"/>
@@ -262,7 +262,7 @@
         <line num="25" count="4" type="stmt"/>
         <line num="28" count="5" type="stmt"/>
       </file>
-      <file name="Workspace.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/models/Workspace.js">
+      <file name="Workspace.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/models/Workspace.js">
         <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
         <line num="3" count="3" type="stmt"/>
         <line num="14" count="3" type="stmt"/>
@@ -271,7 +271,7 @@
     </package>
     <package name="routes">
       <metrics statements="18" coveredstatements="18" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
-      <file name="promptRoutes.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/routes/promptRoutes.js">
+      <file name="promptRoutes.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/routes/promptRoutes.js">
         <metrics statements="9" coveredstatements="9" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
         <line num="16" count="2" type="stmt"/>
         <line num="18" count="2" type="stmt"/>
@@ -283,14 +283,14 @@
         <line num="38" count="2" type="stmt"/>
         <line num="41" count="2" type="stmt"/>
       </file>
-      <file name="userRoutes.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/routes/userRoutes.js">
+      <file name="userRoutes.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/routes/userRoutes.js">
         <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
         <line num="4" count="3" type="stmt"/>
         <line num="7" count="3" type="stmt"/>
         <line num="10" count="3" type="stmt"/>
         <line num="12" count="3" type="stmt"/>
       </file>
-      <file name="workspaceRoutes.js" path="/home/iiitb/Vidu_SE/SEProject/Mernify/Backend/routes/workspaceRoutes.js">
+      <file name="workspaceRoutes.js" path="/home/paritosh-tiwari/Web_Development_Summer_Course/React/Promptly_testing/Backend/routes/workspaceRoutes.js">
         <metrics statements="5" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
         <line num="11" count="2" type="stmt"/>
         <line num="12" count="2" type="stmt"/>
